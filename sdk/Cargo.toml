@@ -1,0 +1,20 @@
+[package]
+name = "noctiforge-sdk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+noctiforge-protocol = { git = "https://github.com/ow1lab/NoctiForge.git" }
+serde = "1.0"
+serde_json = "1.0"
+prost = "0.14"
+noctiforge-sdk-macros = { path = "../macros" }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+futures-executor = "0.3"
+
+[dev-dependencies]
+futures-executor = "0.3"
+
+[lints]
+workspace = true
