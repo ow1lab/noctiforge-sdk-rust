@@ -438,7 +438,7 @@ checksum = "1d87ecb2933e8aeadb3e3a02b828fed80a7528047e68b4f424523a0981a3a084"
 [[package]]
 name = "noctiforge-protocol"
 version = "0.1.0"
-source = "git+https://github.com/ow1lab/NoctiForge.git#09e69d510f547d4ff22d540816ccd89e20d9ad13"
+source = "git+https://github.com/ow1lab/NoctiForge.git?rev=b69ed5fae38673b8f3da31a2f52372862a85d373#b69ed5fae38673b8f3da31a2f52372862a85d373"
 dependencies = [
  "prost",
  "tonic",
