@@ -1,3 +1,6 @@
+// This example is a WASM guest; its entry points are generated only on WASM.
+#![cfg(target_arch = "wasm32")]
+
 use noctiforge_sdk::{Context, Problem, handler};
 use serde::{Deserialize, Serialize};
 

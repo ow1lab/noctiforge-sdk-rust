@@ -1,3 +1,4 @@
+#[cfg(any(target_arch = "wasm32", test))]
 mod handler;
 
 #[doc(hidden)]
